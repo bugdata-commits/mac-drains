@@ -7,4 +7,6 @@
 - [x] Use original illustrative service photography and clearly disclose that service photos are illustrative.
 - [x] Add a labeled, validated customer-service request form that opens a prefilled WhatsApp message and explains that sending an inquiry does not confirm an appointment.
 - [x] Keep the site static and GitHub Pages-compatible, with responsive layout, accessible navigation, metadata, and local-business structured data.
-- [ ] Review the published mobile and desktop layouts and confirm GitHub Pages deployment.
+- [x] Use the supplied image as an optimized, responsive hero background and polish the homepage hierarchy, spacing, accessibility, and service wording while keeping CCTV clearly defined as property security-camera installation, not drain-pipe inspection.
+- [ ] Review the published mobile and desktop layouts in a browser.
+- [ ] Confirm GitHub Pages deployment.
