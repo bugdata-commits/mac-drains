@@ -13,3 +13,7 @@ License terms: [Pexels License](https://www.pexels.com/license/). Images are ill
 ## Supplied jetting image
 
 `jetting-service.webp` is an optimized WebP copy of the jetting photograph supplied by the site owner for this update. The original was not reopened for inspection. The owner is responsible for confirming the source rights of this supplied image.
+
+## Supplied hero banner
+
+`mac-drains-hero-banner.webp` is a lossless conversion of the PNG image supplied by the site owner for the hero. Its dimensions and decoded pixels are identical to the supplied file, and it is displayed at its original aspect ratio; its embedded wording is part of the artwork. Its provenance and third-party rights were not independently verified. Note: the artwork contains the embedded label “CCTV Drain Inspections,” while the site’s service information says Mac Drains installs property CCTV and does not offer drain-pipe CCTV inspection. Consider correcting that artwork before using it in advertising.

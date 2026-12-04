@@ -58,3 +58,10 @@
   .service-card--illustrated .service-image{height:180px}
   .service-card-content{padding:17px 16px}
 }
+
+/* Full-width supplied hero artwork; keep every edge and all printed artwork intact. */
+.hero.hero--image-only{height:auto;min-height:0;max-height:none;padding:0;background:transparent;overflow:hidden;color:inherit}
+.hero-banner-link{display:block;width:100%;line-height:0}
+.hero-banner-link:focus-visible{outline:4px solid #c9ee78;outline-offset:-4px}
+.hero-banner{display:block;width:100%;height:auto;max-width:none;aspect-ratio:1672/941;object-fit:contain}
+.visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
